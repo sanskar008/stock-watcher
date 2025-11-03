@@ -65,7 +65,7 @@ setInterval(async () => {
       await stock.save();
     }
 
-    console.log(`Prices updated for ${stocks.length} stocks`);
+    // price updates are applied silently
   } catch (error) {
     console.error('Error updating prices:', error);
   }
