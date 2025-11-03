@@ -4,12 +4,12 @@ A modern, responsive React + TypeScript frontend for the Stock Watchlist applica
 
 ## Features
 
-- 🎨 Modern, responsive UI with TailwindCSS
-- ✨ Smooth animations with Framer Motion
-- 🔔 Toast notifications for user feedback
-- 📱 Mobile-first responsive design
-- ⚡ Fast development with Vite
-- 🎯 TypeScript for type safety
+- Modern, responsive UI with TailwindCSS
+- Smooth animations with Framer Motion
+- Toast notifications for user feedback
+- Mobile-first responsive design
+- Fast development with Vite
+- TypeScript for type safety
 
 ## Setup
 
